@@ -5,11 +5,11 @@ class Shelbi < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jlong/shelbi/releases/download/v0.15.0/shelbi_Darwin_arm64.tar.gz"
-      sha256 "88f341c09abd1781c3ae16c756079e6bcc0c5d3c3e945d61cdf76f0a9a4c478c"
+      url "https://github.com/jlong/shelbi/releases/download/v0.16.0/shelbi_Darwin_arm64.tar.gz"
+      sha256 "cd012c00561e247424f74fbcd331b669e96d979bf6d7da32d1fcc75414e61ed6"
     else
-      url "https://github.com/jlong/shelbi/releases/download/v0.15.0/shelbi_Darwin_x86_64.tar.gz"
-      sha256 "4f290cb9b9a5c0753097f089d69cf47a0cbde6677dcc8fddd7bdca91b9bd951b"
+      url "https://github.com/jlong/shelbi/releases/download/v0.16.0/shelbi_Darwin_x86_64.tar.gz"
+      sha256 "3a37f9c659e7bf07935fa1d5e02809a2ae34476cf51d5253113a8a11f5952668"
     end
   end
 
@@ -26,5 +26,6 @@ class Shelbi < Formula
     assert_path_exists pkgshare/"plugins/shelbi-awareness/.claude-plugin/plugin.json"
     assert_path_exists pkgshare/"plugins/shelbi-awareness/hooks/hooks.json"
     assert_path_exists pkgshare/"plugins/shelbi-awareness/monitors/monitors.json"
+    assert_path_exists pkgshare/"plugins/shelbi-docs/skills/shelbi-docs/SKILL.md"
   end
 end

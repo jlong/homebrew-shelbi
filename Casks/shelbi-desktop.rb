@@ -1,6 +1,6 @@
 cask "shelbi-desktop" do
-  version "0.15.0"
-  sha256 "5c3607bd2058be3f3e397c4d90044c75c07ac43da4e4f807bb1bc81d9bbbb1c7"
+  version "0.16.0"
+  sha256 "7c842890396b1e509d537ab0bc4cfdcd0267dc869106f7f9717be672f865a2d0"
 
   url "https://github.com/jlong/shelbi/releases/download/v#{version}/Shelbi-#{version}-arm64.zip"
   name "Shelbi"

@@ -5,11 +5,11 @@ class Shelbi < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jlong/shelbi/releases/download/v0.16.0/shelbi_Darwin_arm64.tar.gz"
-      sha256 "cd012c00561e247424f74fbcd331b669e96d979bf6d7da32d1fcc75414e61ed6"
+      url "https://github.com/jlong/shelbi/releases/download/v0.17.0/shelbi_Darwin_arm64.tar.gz"
+      sha256 "fd44da82b2b885d6ed1aa89a49cdb5f647fcc810409e09eb83ff93a5c8730b61"
     else
-      url "https://github.com/jlong/shelbi/releases/download/v0.16.0/shelbi_Darwin_x86_64.tar.gz"
-      sha256 "3a37f9c659e7bf07935fa1d5e02809a2ae34476cf51d5253113a8a11f5952668"
+      url "https://github.com/jlong/shelbi/releases/download/v0.17.0/shelbi_Darwin_x86_64.tar.gz"
+      sha256 "ed81e785066e5bb323d660f6c7028c8e2db00d8fadb7d285de50aaa5abc5dbcc"
     end
   end
 
